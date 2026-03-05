@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nalyta Precelia Anggita — Web Developer</title>
+    <!-- 🌸 Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── CUSTOM CURSOR ──────────────────────────────────── -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- ── NAVBAR ─────────────────────────────────────────── -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar__logo">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">DevStudio</span>
+      </div>
+
+      <ul class="navbar__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="navbar__cta">
+        <a href="#contact" class="btn-primary">Hire Me</a>
+      </div>
+
+      <!-- hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- ── MOBILE DRAWER ──────────────────────────────────── -->
+    <nav class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" onclick="closeDrawer()">Home</a>
+      <a href="#about" onclick="closeDrawer()">About</a>
+      <a href="#portfolio" onclick="closeDrawer()">Portfolio</a>
+      <a href="#contact" onclick="closeDrawer()">Contact</a>
+      <a href="#contact" class="btn-primary" onclick="closeDrawer()" style="text-align: center">
+        Hire Me 🌸
+      </a>
+    </nav>
+
+    <!-- ── HERO SECTION ────────────────────────────────────── -->
+    <section class="hero" id="home">
+      <!-- floating deco -->
+      <span class="hero-deco" style="--dur: 6s; --delay: 0s; --size: 2rem; top: 18%; left: 8%">
+        🌸
+      </span>
+      <span class="hero-deco" style="--dur: 8s; --delay: 1s; --size: 1.6rem; top: 70%; left: 12%">
+        ⭐
+      </span>
+      <span
+        class="hero-deco"
+        style="--dur: 7s; --delay: 0.5s; --size: 1.8rem; top: 25%; right: 10%"
+      >
+        💫
+      </span>
+      <span class="hero-deco" style="--dur: 9s; --delay: 2s; --size: 1.4rem; top: 60%; right: 8%">
+        🩷
+      </span>
+
+      <div class="hero__content">
+        <span class="hero__badge">Available for Work</span>
+        <h1 class="hero__title">
+          Hi, saya
+          <span class="highlight">Nalyta Precelia Anggita</span>
+          <br />
+          Web Developer
+        </h1>
+        <p class="hero__desc">
+          Saya membangun website yang cepat, responsif, dan tampak profesional. Mari buat sesuatu
+          yang luar biasa bersama.
+        </p>
+        <div class="hero__actions">
+          <a href="#portfolio" class="btn-primary">Lihat Portfolio ✨</a>
+          <a href="#contact" class="btn-outline">Hubungi Saya 💌</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SKILLS SECTION ──────────────────────────────────── -->
+    <section class="skills" id="about">
+      <div class="container">
+        <h2 class="section-title">
+          Keahlian
+          <span class="highlight">Saya</span>
+        </h2>
+        <p class="section-subtitle">Teknologi yang saya kuasai ✨</p>
+
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128195;</div>
+            <h3>HTML5</h3>
+            <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__icon">&#127912;</div>
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__icon">&#9889;</div>
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128279;</div>
+            <h3>Git & GitHub</h3>
+            <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128640;</div>
+            <h3>Performance</h3>
+            <p>Optimasi loading, image compression, dan Core Web Vitals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PORTFOLIO SECTION ───────────────────────────────── -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">
+          My
+          <span class="highlight">Portfolio</span>
+        </h2>
+        <p class="section-subtitle">Beberapa project yang pernah saya kerjakan 🎀</p>
+
+        <div class="portfolio__grid">
+          <div class="portfolio-card">
+            <div class="portfolio-card__img--placeholder">🛒</div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__tag">Python</span>
+              <h3 class="portfolio-card__title">Aplikasi Antrian Belanja Berbasis Terminal</h3>
+              <p class="portfolio-card__desc">
+                Aplikasi terminal untuk mengelola antrian belanja online dengan fitur CRUD, validasi
+                input, dan penyimpanan data sederhana.
+              </p>
+              <a href="#" class="portfolio-card__link">Lihat Project &rarr;</a>
+            </div>
+          </div>
+
+          <div class="portfolio-card">
+            <div class="portfolio-card__img--placeholder">🗄️</div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__tag">HTML · CSS · JS</span>
+              <h3 class="portfolio-card__title">CRUD Apps</h3>
+              <p class="portfolio-card__desc">
+                Aplikasi web dengan fitur login, dashboard, dan operasi CRUD untuk data pengguna.
+              </p>
+              <a href="#" class="portfolio-card__link">Lihat Project &rarr;</a>
+            </div>
+          </div>
+
+          <div class="portfolio-card">
+            <div class="portfolio-card__img--placeholder">🎨</div>
+            <div class="portfolio-card__body">
+              <span class="portfolio-card__tag">Figma</span>
+              <h3 class="portfolio-card__title">Desain Mockup</h3>
+              <p class="portfolio-card__desc">
+                Desain antarmuka aplikasi menggunakan Figma, fokus pada UX/UI yang intuitif dan
+                estetis.
+              </p>
+              <a href="#" class="portfolio-card__link">Lihat Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ─────────────────────────────────── -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">
+          Hubungi
+          <span class="highlight">Saya</span>
+        </h2>
+        <p class="section-subtitle">
+          Tertarik bekerja sama? Langsung hubungi lewat platform berikut 💕
+        </p>
+
+        <div class="contact__grid">
+          <a
+            href="https://wa.me/6281234567890?text=Halo%20Giovani%2C%20saya%20tertarik%20bekerja%20sama%20dengan%20kamu!"
+            target="_blank"
+            class="contact-card"
+          >
+            <span class="contact-card__icon">💬</span>
+            <span class="contact-card__label">WhatsApp</span>
+          </a>
+
+          <a
+            href="/cdn-cgi/l/email-protection#b2d7dfd3dbdef2d7cad3dfc2ded79cd1dddf8dc1c7d0d8d7d1c68fe2c0ddd8d7d1c6978082fbdcc3c7dbc0cb94d0ddd6cb8ffad3dedd978082f5dbddc4d3dcdb9780f1978082c1d3cbd3978082dbdcd5dbdc978082dfd7dcd6dbc1d9c7c1dbd9d3dc978082c2c0ddd8d7d1c6978082d0d7c0c1d3dfd3978082d9d3dfc79c"
+            class="contact-card"
+          >
+            <span class="contact-card__icon">✉️</span>
+            <span class="contact-card__label">Email</span>
+          </a>
+
+          <a href="https://linkedin.com/in/username" target="_blank" class="contact-card">
+            <span class="contact-card__icon">💼</span>
+            <span class="contact-card__label">LinkedIn</span>
+          </a>
+
+          <a href="https://github.com/username" target="_blank" class="contact-card">
+            <span class="contact-card__icon">🐙</span>
+            <span class="contact-card__label">GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ──────────────────────────────────────────── -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <span class="footer__brand">&#9670; DevStudio</span>
+          <p class="footer__copy">
+            &copy; 2025 Nalyta Precelia Anggita &nbsp;🌸&nbsp; Dibuat dengan HTML &amp; CSS murni.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── SCRIPTS ─────────────────────────────────────────── -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script>
+      /* --- Custom Cursor (lightweight, no rAF loop) --- */
+      const cursor = document.getElementById('cursor');
+      document.addEventListener(
+        'mousemove',
+        (e) => {
+          cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+        },
+        { passive: true }
+      );
+
+      /* --- Navbar scroll class --- */
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 30);
+      });
+
+      /* --- Hamburger / Mobile drawer --- */
+      const hamburger = document.getElementById('hamburger');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('open');
+        mobileDrawer.classList.toggle('open');
+        document.body.style.overflow = mobileDrawer.classList.contains('open') ? 'hidden' : '';
+      });
+
+      function closeDrawer() {
+        hamburger.classList.remove('open');
+        mobileDrawer.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    </script>
+  </body>
+</html>
